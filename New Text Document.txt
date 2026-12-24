@@ -1,0 +1,228 @@
+
+Skip to Main Content
+
+
+Search
+[Alt+S]
+
+
+
+
+Europe (Stockholm)
+
+pandharikadamaws (559272000425)
+pandharikadamaws
+
+CloudFormation
+IaC generator
+temp
+CloudFormation
+IaC generator
+temp
+
+You have successfully created the template. Next, you can migrate to CDK or import to a stack.
+
+temp
+
+Edit
+Delete
+Template details
+Template generation status
+Complete
+Template ID
+arn:aws:cloudformation:eu-north-1:559272000425:generatedTemplate/0a1ac6bd-96b5-4a15-b5ea-db79e7ade833
+Creation time
+2026-09-29 18:39:52 UTC+0400
+Updated time
+2026-09-29 18:40:03 UTC+0400
+Configurations
+Deletion policy
+RETAIN
+Update replace policy
+RETAIN
+Built off existing stack
+-
+Share your feedback on the generated template.
+Give feedback
+
+
+Template definition
+
+Template resources
+
+AWS CDK
+Template
+YAML
+Download
+Copy template
+Import to stack
+Some optional properties were not included in the template. You can download the template and add the optional properties if they are configured for your resourcesLearn more 
+View warning details
+Import edited template
+
+Template
+
+Canvas
+Line	Template
+---
+Metadata:
+  AWSToolsMetrics:
+    IaC_Generator: "arn:aws:cloudformation:eu-north-1:559272000425:generatedTemplate/0a1ac6bd-96b5-4a15-b5ea-db79e7ade833"
+Parameters:
+  KeyName:
+    Default: "pk"
+    Type: "String"
+    Description: "Name of an existing EC2 KeyPair to enable SSH access"
+Resources:
+  EC2Instance:
+    UpdateReplacePolicy: "Retain"
+    Type: "AWS::EC2::Instance"
+    DeletionPolicy: "Retain"
+    Properties:
+      Tenancy: "default"
+      PrivateIpAddress: "172.31.20.171"
+      MetadataOptions:
+        HttpPutResponseHopLimit: 2
+        HttpProtocolIpv6: "disabled"
+        HttpTokens: "required"
+        InstanceMetadataTags: "disabled"
+        HttpEndpoint: "enabled"
+      InstanceInitiatedShutdownBehavior: "stop"
+      BlockDeviceMappings:
+      - Ebs:
+          SnapshotId: "snap-0daa3352eee6d6973"
+          VolumeType: "gp3"
+          Iops: 3000
+          VolumeSize: 8
+          Encrypted: false
+          DeleteOnTermination: true
+        DeviceName: "/dev/xvda"
+      PrivateDnsNameOptions:
+        EnableResourceNameDnsARecord: true
+        HostnameType: "ip-name"
+        EnableResourceNameDnsAAAARecord: false
+      SecurityGroupIds:
+      - "sg-035ed1549a147166f"
+      EbsOptimized: true
+      DisableApiTermination: false
+      SourceDestCheck: true
+      PlacementGroupName: ""
+      NetworkInterfaces:
+      - Ipv6Addresses: []
+        SecondaryPrivateIpAddressCount: 0
+        NetworkInterfaceId: "eni-0494a8cec94ba07d4"
+        DeviceIndex: "0"
+      ImageId: "ami-071a252e224dedd41"
+      InstanceType: "t3.micro"
+      Monitoring: false
+      Tags:
+      - Value: "ins"
+        Key: "Name"
+      CreditSpecification:
+        CPUCredits: "unlimited"
+  EC2VPC:
+    UpdateReplacePolicy: "Retain"
+    Type: "AWS::EC2::VPC"
+    DeletionPolicy: "Retain"
+    Properties:
+      CidrBlock: "172.31.0.0/16"
+      EnableDnsSupport: true
+      InstanceTenancy: "default"
+      EnableDnsHostnames: true
+      Tags: []
+  EC2VolumeAttachment:
+    UpdateReplacePolicy: "Retain"
+    Type: "AWS::EC2::VolumeAttachment"
+    DeletionPolicy: "Retain"
+    Properties:
+      VolumeId: "vol-08264fb35051ebcc5"
+      InstanceId: "i-0c116d402894a8df9"
+      Device: "/dev/xvda"
+      EbsCardIndex: 0
+  EC2NetworkInterface:
+    UpdateReplacePolicy: "Retain"
+    Type: "AWS::EC2::NetworkInterface"
+    DeletionPolicy: "Retain"
+    Properties:
+      SourceDestCheck: true
+      Description: ""
+      PrivateIpAddresses:
+      - PrivateIpAddress: "172.31.20.171"
+        Primary: true
+      Ipv6PrefixCount: 0
+      Ipv4Prefixes: []
+      Ipv4PrefixCount: 0
+      GroupSet:
+      - "sg-035ed1549a147166f"
+      Ipv6Prefixes: []
+      SubnetId: "subnet-0707f74808a674f88"
+      Tags: []
+  EC2Volume:
+    UpdateReplacePolicy: "Retain"
+    Type: "AWS::EC2::Volume"
+    DeletionPolicy: "Retain"
+    Properties:
+      MultiAttachEnabled: false
+      SnapshotId: "snap-0daa3352eee6d6973"
+      VolumeType: "gp3"
+      Encrypted: false
+      Size: 8
+      AutoEnableIO: true
+      AvailabilityZoneId: "eun1-az1"
+      AvailabilityZone: "eu-north-1a"
+      Throughput: 125
+      Iops: 3000
+      Tags: []
+  EC2Subnet:
+    UpdateReplacePolicy: "Retain"
+    Type: "AWS::EC2::Subnet"
+    DeletionPolicy: "Retain"
+    Properties:
+      MapPublicIpOnLaunch: true
+      EnableDns64: false
+      VpcId: "vpc-014d92f37b4fe8653"
+      AvailabilityZoneId: "eun1-az1"
+      PrivateDnsNameOptionsOnLaunch:
+        EnableResourceNameDnsARecord: false
+        HostnameType: "ip-name"
+        EnableResourceNameDnsAAAARecord: false
+      AvailabilityZone: "eu-north-1a"
+      CidrBlock: "172.31.16.0/20"
+      Ipv6Native: false
+      Tags: []
+  EC2SecurityGroup:
+    UpdateReplacePolicy: "Retain"
+    Type: "AWS::EC2::SecurityGroup"
+    DeletionPolicy: "Retain"
+    Properties:
+      GroupDescription: "launch-wizard-1 created 2026-09-29T14:30:13.265Z"
+      GroupName: "launch-wizard-1"
+      VpcId: "vpc-014d92f37b4fe8653"
+      SecurityGroupIngress:
+      - CidrIp: "0.0.0.0/0"
+        IpProtocol: "tcp"
+        FromPort: 80
+        ToPort: 80
+      - CidrIp: "0.0.0.0/0"
+        IpProtocol: "tcp"
+        FromPort: 22
+        ToPort: 22
+      - CidrIp: "0.0.0.0/0"
+        IpProtocol: "tcp"
+        FromPort: 443
+        ToPort: 443
+      SecurityGroupEgress:
+      - CidrIp: "0.0.0.0/0"
+        IpProtocol: "-1"
+Copy
+
+CloudShell
+Agent Toolkit for AWS
+Feedback
+
+Console Mobile App
+© 2026, Amazon Web Services, Inc. or its affiliates.
+Privacy
+Terms
+Cookie preferences
+Complete
