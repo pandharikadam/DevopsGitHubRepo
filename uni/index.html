@@ -1,85 +1,153 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ABC University</title>
-
-    <!-- Connecting CSS file -->
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover programs, campus life, and opportunities at Northstar University.">
+  <title>Northstar University | Shape Your Future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Admissions open for the 2027 academic year</span>
+      <a href="#apply">Apply now <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
 
-    <!-- Header Section -->
-    <header>
-        <div class="logo">ABC University</div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Northstar University home">
+        <span class="brand-mark">N</span>
+        <span class="brand-name">NORTHSTAR <small>UNIVERSITY</small></span>
+      </a>
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation">
+      <label for="menu-toggle" class="menu-button" aria-hidden="true"><span></span><span></span><span></span></label>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#campus">Campus life</a>
+        <a href="#news">News</a>
+        <a class="nav-apply" href="#apply">Apply today <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About Us</a>
-            <a href="#courses">Courses</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
-
-    <!-- Home Section -->
+  <main>
     <section class="hero" id="home">
-        <div class="hero-content">
-            <h1>Welcome to ABC University</h1>
-            <p>Building Knowledge, Creating Opportunities and Shaping Futures.</p>
-            <a href="#courses" class="btn">Explore Courses</a>
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow light">LEARN WITH PURPOSE. LEAD WITH CONFIDENCE.</p>
+        <h1>Your future<br><em>starts here.</em></h1>
+        <p class="hero-copy">Discover what inspires you, build skills that matter, and make an impact that lasts.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#programs">Explore programs <span>→</span></a>
+          <a class="text-link light-link" href="#about">Discover Northstar <span>↗</span></a>
         </div>
+        <div class="hero-note"><span class="note-line"></span><span>Curiosity today. Possibility tomorrow.</span></div>
+      </div>
+      <div class="hero-index"><span>01</span> / 04</div>
     </section>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-        <h2>About Our University</h2>
-
-        <p>
-            ABC University is committed to providing quality education
-            and developing future leaders. We offer modern facilities,
-            experienced faculty and a student-friendly learning environment.
-        </p>
+    <section class="stats-strip" aria-label="University highlights">
+      <div class="container stats-grid">
+        <div><strong>25<span>+</span></strong><small>Years of excellence</small></div>
+        <div><strong>12k<span>+</span></strong><small>Students worldwide</small></div>
+        <div><strong>60<span>+</span></strong><small>Academic programs</small></div>
+        <div><strong>90<span>%</span></strong><small>Graduate success rate</small></div>
+      </div>
     </section>
 
-    <!-- Courses Section -->
-    <section class="courses" id="courses">
-        <h2>Our Popular Courses</h2>
-
-        <div class="course-container">
-
-            <div class="course-card">
-                <h3>Computer Science</h3>
-                <p>Learn programming, software development and technology.</p>
-            </div>
-
-            <div class="course-card">
-                <h3>Business Administration</h3>
-                <p>Develop management, leadership and business skills.</p>
-            </div>
-
-            <div class="course-card">
-                <h3>Engineering</h3>
-                <p>Explore engineering concepts and practical applications.</p>
-            </div>
-
+    <section class="section about-section" id="about">
+      <div class="container two-col">
+        <div class="section-intro">
+          <p class="eyebrow">WELCOME TO NORTHSTAR</p>
+          <h2>More than a degree.<br><em>A direction for life.</em></h2>
         </div>
+        <div class="about-copy">
+          <p class="lead">We bring ambitious people together to question, create, and shape a better tomorrow.</p>
+          <p>At Northstar, learning goes beyond the classroom. Work alongside inspiring faculty, explore ideas across disciplines, and gain the confidence to turn knowledge into action.</p>
+          <a class="text-link" href="#campus">Get to know us <span>→</span></a>
+        </div>
+      </div>
+      <div class="container about-image-wrap">
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1800&q=85" alt="University campus building surrounded by trees">
+        <div class="image-caption"><span>01 — OUR CAMPUS</span><span>A place to belong. A place to become.</span></div>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
+    <section class="section programs-section" id="programs">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">FIND YOUR PATH</p><h2>Ideas become <em>possibilities.</em></h2></div>
+          <a class="text-link" href="#apply">View all programs <span>→</span></a>
+        </div>
+        <div class="program-grid">
+          <article class="program-card">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="Student working with technology">
+            <div class="program-content"><span class="program-number">01 / TECHNOLOGY</span><h3>Computing &amp; Innovation</h3><p>Build tomorrow's technology through creativity and practical problem-solving.</p><a href="#apply" aria-label="Explore Computing and Innovation">Explore program <span>↗</span></a></div>
+          </article>
+          <article class="program-card">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85" alt="Students collaborating around a table">
+            <div class="program-content"><span class="program-number">02 / BUSINESS</span><h3>Business &amp; Leadership</h3><p>Turn bold ideas into meaningful ventures and responsible leadership.</p><a href="#apply" aria-label="Explore Business and Leadership">Explore program <span>↗</span></a></div>
+          </article>
+          <article class="program-card">
+            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=85" alt="Engineering student working in a laboratory">
+            <div class="program-content"><span class="program-number">03 / ENGINEERING</span><h3>Engineering &amp; Design</h3><p>Design thoughtful solutions for the challenges shaping our world.</p><a href="#apply" aria-label="Explore Engineering and Design">Explore program <span>↗</span></a></div>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <h2>Contact Us</h2>
-        <p>Email: info@abcuniversity.com</p>
+    <section class="campus-section" id="campus">
+      <div class="campus-image"></div>
+      <div class="campus-content">
+        <p class="eyebrow light">LIFE AT NORTHSTAR</p>
+        <h2>Big ideas.<br><em>Closer connections.</em></h2>
+        <p>Find your people, discover new interests, and make memories in a campus community that gives you room to grow.</p>
+        <a class="button button-outline" href="#news">Explore campus life <span>→</span></a>
+      </div>
+    </section>
 
+    <section class="section news-section" id="news">
+      <div class="container section-heading">
+        <div><p class="eyebrow">WHAT'S HAPPENING</p><h2>Life in <em>motion.</em></h2></div>
+        <a class="text-link" href="#contact">More university news <span>→</span></a>
+      </div>
+      <div class="container news-grid">
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=900&q=85" alt="University students at an outdoor campus event">
+          <div class="news-meta">CAMPUS • 12 DECEMBER 2026</div><h3>Meet the people making our campus a community.</h3><a href="#contact">Read story ↗</a>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=85" alt="Students studying together">
+          <div class="news-meta">LEARNING • 04 DECEMBER 2026</div><h3>New opportunities to learn beyond the lecture hall.</h3><a href="#contact">Read story ↗</a>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=85" alt="Graduates celebrating together">
+          <div class="news-meta">ALUMNI • 28 NOVEMBER 2026</div><h3>Our graduates are taking their ideas into the world.</h3><a href="#contact">Read story ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="apply-section" id="apply">
+      <div class="container apply-inner">
+        <div><p class="eyebrow light">YOUR NEXT CHAPTER</p><h2>Ready to find<br><em>your north star?</em></h2></div>
+        <div class="apply-copy"><p>Take the first step toward a future shaped by your curiosity and ambition.</p><a class="button button-gold" href="mailto:admissions@example.com">Start your application <span>→</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">N</span><span class="brand-name">NORTHSTAR <small>UNIVERSITY</small></span></a>
+      <div class="footer-contact"><span>GET IN TOUCH</span><a href="mailto:hello@example.com">hello@example.com</a><p>Dubai, United Arab Emirates</p></div>
+      <div class="footer-links"><span>EXPLORE</span><a href="#about">About us</a><a href="#programs">Programs</a><a href="#campus">Campus life</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Northstar University. Demo website.</span><a href="#home">Back to top ↑</a></div>
+  </footer>
 </body>
 </html>
-        <p>Phone: +971 50 123 4567</p>
-        <p>&copy; 2026 ABC University. All Rights Reserved.</p>
-    </footer>
-
