@@ -1,0 +1,176 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #123456;
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #f4c542;
+}
+
+/* Home Section */
+.hero {
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.6),
+        rgba(0, 0, 0, 0.6)
+    ),
+    url("https://images.unsplash.com/photo-1562774053-701939374585?w=1600")
+    center/cover no-repeat;
+
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #f4c542;
+    color: #123456;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: white;
+}
+
+/* About Section */
+.about {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.about h2,
+.courses h2,
+.contact h2 {
+    color: #123456;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+    gap: 25px;
+    flex-wrap: wrap;
+}
+    padding: 30px;
+    width: 280px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.course-card h3 {
+    color: #123456;
+    margin-bottom: 15px;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* Contact Section */
+.contact {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.contact p {
+    margin: 8px 0;
+}
+
+/* Footer */
+footer {
+    }
+
+    nav a {
+    background-color: #123456;
+        display: inline-block;
+    }
+    }
+
+    .course-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+    .hero-content h1 {
+        font-size: 30px;
+    color: white;
+    text-align: center;
+        margin: 8px;
+    padding: 20px;
+}
+        padding: 20px;
+    header {
+        flex-direction: column;
+        gap: 15px;
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+.course-card {
+    background-color: white;
+.course-container {
+    display: flex;
+    justify-content: center;
+.about p {
+    max-width: 800px;
+
+    margin: auto;
+    text-align: center;
+}
+    font-size: 17px;
+    background-color: #f2f5f9;
+    padding: 60px 10%;
+}
+
+.courses {
+
