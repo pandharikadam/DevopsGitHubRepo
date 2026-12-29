@@ -9,6 +9,31 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <style>
+    /* Login button added to the main navigation */
+    .nav-login {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 21px;
+      margin-left: 8px;
+      border: 1px solid #c69b55;
+      border-radius: 3px;
+      background: #c69b55;
+      color: #172b2a !important;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background .2s ease, color .2s ease, transform .2s ease;
+    }
+    .nav-login:hover {
+      background: transparent;
+      color: #c69b55 !important;
+      transform: translateY(-1px);
+    }
+    @media (max-width: 760px) {
+      .nav-login { margin: 10px 0 0; align-self: flex-start; }
+    }
+  </style>
 </head>
 <body>
   <div class="topbar">
@@ -32,6 +57,7 @@
         <a href="#campus">Campus life</a>
         <a href="#news">News</a>
         <a class="nav-apply" href="#apply">Apply today <span>↗</span></a>
+        <a class="nav-login" href="login.html">Login</a>
       </nav>
     </div>
   </header>
